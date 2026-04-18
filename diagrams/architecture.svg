@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f9fc"/>
+  <rect x="40" y="24" width="1520" height="86" rx="20" fill="#20324e"/>
+  <text x="76" y="72" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">GCP REAL-TIME PIPELINE WITH TERRAFORM</text>
+  <text x="1120" y="72" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffd35c">Production Structure</text>
+
+  <rect x="40" y="140" width="730" height="710" rx="20" fill="#ffffff" stroke="#d9e0ea" stroke-width="3"/>
+  <text x="70" y="180" font-size="28" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#20324e">Repository Structure</text>
+
+  <text x="80" y="225" font-size="22" font-family="Courier New, monospace" fill="#202020">gcp-terraform-realtime-pipeline/</text>
+  <text x="110" y="255" font-size="22" font-family="Courier New, monospace" fill="#202020">.github/workflows/</text>
+  <text x="150" y="285" font-size="22" font-family="Courier New, monospace" fill="#202020">terraform.yml</text>
+  <text x="110" y="315" font-size="22" font-family="Courier New, monospace" fill="#202020">environments/</text>
+  <text x="150" y="345" font-size="22" font-family="Courier New, monospace" fill="#202020">dev.tfvars</text>
+  <text x="150" y="375" font-size="22" font-family="Courier New, monospace" fill="#202020">prod.tfvars</text>
+  <text x="110" y="405" font-size="22" font-family="Courier New, monospace" fill="#202020">modules/</text>
+  <text x="150" y="435" font-size="22" font-family="Courier New, monospace" fill="#202020">gcp_realtime_pipeline/</text>
+  <text x="190" y="465" font-size="22" font-family="Courier New, monospace" fill="#202020">main.tf</text>
+  <text x="190" y="495" font-size="22" font-family="Courier New, monospace" fill="#202020">variables.tf</text>
+  <text x="190" y="525" font-size="22" font-family="Courier New, monospace" fill="#202020">outputs.tf</text>
+  <text x="110" y="555" font-size="22" font-family="Courier New, monospace" fill="#202020">terraform/</text>
+  <text x="150" y="585" font-size="22" font-family="Courier New, monospace" fill="#202020">backend.tf.example</text>
+  <text x="150" y="615" font-size="22" font-family="Courier New, monospace" fill="#202020">providers.tf</text>
+  <text x="150" y="645" font-size="22" font-family="Courier New, monospace" fill="#202020">main.tf</text>
+  <text x="150" y="675" font-size="22" font-family="Courier New, monospace" fill="#202020">variables.tf</text>
+  <text x="150" y="705" font-size="22" font-family="Courier New, monospace" fill="#202020">outputs.tf</text>
+  <text x="110" y="735" font-size="22" font-family="Courier New, monospace" fill="#202020">diagrams/</text>
+  <text x="150" y="765" font-size="22" font-family="Courier New, monospace" fill="#202020">architecture.svg</text>
+  <text x="110" y="795" font-size="22" font-family="Courier New, monospace" fill="#202020">scripts/</text>
+  <text x="150" y="825" font-size="22" font-family="Courier New, monospace" fill="#202020">bootstrap_backend.sh</text>
+
+  <rect x="820" y="140" width="720" height="118" rx="18" fill="#764ec8"/>
+  <text x="850" y="173" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">Architecture Layer</text>
+  <text x="850" y="205" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Pub/Sub for ingestion</text>
+  <text x="850" y="230" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- BigQuery for analytics</text>
+  <text x="1160" y="205" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Cloud Storage for archive</text>
+  <text x="1160" y="230" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Service account for workloads</text>
+
+  <rect x="820" y="278" width="720" height="118" rx="18" fill="#f09933"/>
+  <text x="850" y="311" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">Terraform Module Layer</text>
+  <text x="850" y="343" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Reusable module design</text>
+  <text x="850" y="368" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Inputs in variables.tf</text>
+  <text x="1160" y="343" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Outputs for integration</text>
+  <text x="1160" y="368" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Resource logic in main.tf</text>
+
+  <rect x="820" y="416" width="720" height="118" rx="18" fill="#74b44d"/>
+  <text x="850" y="449" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">Environment Layer</text>
+  <text x="850" y="481" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- dev.tfvars and prod.tfvars</text>
+  <text x="850" y="506" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Separate configuration per environment</text>
+  <text x="1160" y="481" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Safer change isolation</text>
+  <text x="1160" y="506" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Reduced configuration drift</text>
+
+  <rect x="820" y="554" width="720" height="118" rx="18" fill="#31a8b1"/>
+  <text x="850" y="587" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">CI/CD Layer</text>
+  <text x="850" y="619" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- GitHub Actions with OIDC</text>
+  <text x="850" y="644" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- terraform fmt and validate</text>
+  <text x="1160" y="619" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Plan on pull request</text>
+  <text x="1160" y="644" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Apply on main branch</text>
+
+  <rect x="820" y="692" width="720" height="118" rx="18" fill="#2e68c9"/>
+  <text x="850" y="725" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">Security and Operations</text>
+  <text x="850" y="757" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Explicit IAM bindings</text>
+  <text x="850" y="782" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Uniform bucket-level access</text>
+  <text x="1160" y="757" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Remote state via GCS backend</text>
+  <text x="1160" y="782" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">- Ready for tfsec and checkov</text>
+
+  <rect x="40" y="860" width="1520" height="26" rx="8" fill="#20324e"/>
+  <text x="56" y="879" font-size="16" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">Use this diagram in your README or LinkedIn post to show production-grade Terraform structure.</text>
+</svg>
