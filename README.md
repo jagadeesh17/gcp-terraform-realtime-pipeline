@@ -20,6 +20,8 @@ This repo is designed to show a clean, reusable structure suitable for real envi
 Producer -> Pub/Sub -> Downstream Consumers / Dataflow / Cloud Run -> BigQuery + Cloud Storage
 
 A sample architecture diagram is available in `diagrams/architecture.svg`.
+![Architecture Diagram](diagrams/architecture.svg)
+
 
 ## Repository Structure
 
